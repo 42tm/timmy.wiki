@@ -6,4 +6,4 @@ Timmy has some ports in other programming languages.
 |[Tommy.js](http://github.com/42tm/tommy.js)|JavaScript|Development|[AGPL v3](http://github.com/IQAndreas/markdown-licenses/blob/master/gnu-agpl-v3.0.md)|[Nguyen Hoang Duong](http://github.com/NOVAglow)|
 
 
-Do you want to create a port for Timmy? Tell us if you do!
+Do you want to create a port of Timmy? Tell us if you do!
