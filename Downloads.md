@@ -20,6 +20,6 @@ Timmy Meside
 ------------
 The experimental build of Timmy, code name "Meside", is the Timmy that has the newest changes and features that haven't gone upstream yet. You can simply grab it by doing:
 ```
-git clone http://github.com/42tm/timmy
+git clone https://github.com/42tm/timmy
 ```
-Note that at some points, it is the latest version released.
+Note that at some points, it **is** the latest version released.
