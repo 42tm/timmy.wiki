@@ -3,7 +3,7 @@ When to reach us?
 
 Reach us when you...
 - have problem(s) using Timmy
-- need help with using Timmy (importing Timmy, using functions, using `TTimmy object`, etc.)
+- need help with using Timmy (importing Timmy, using functions, using `TTimmy` object, etc.)
 - found a bug in Timmy
 - have a new idea/suggestion for Timmy
 - have a user review
