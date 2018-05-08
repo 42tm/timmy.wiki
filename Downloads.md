@@ -1,7 +1,6 @@
-All downloads of Timmy are listed here, along with SHA1 checksum. Sorted from latest to earliest.
-
 Hosted by GitHub
 ----------------
+All downloads of Timmy on GitHub are listed here, along with SHA1 checksum. Sorted from latest to earliest. The links are direct download links; that is, if you click on one, you will get Timmy downloaded onto your PC immediately.
 
 ||File type|SHA1 checksum|
 |---|:---:|---|
