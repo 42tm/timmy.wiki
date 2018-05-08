@@ -12,6 +12,7 @@ Reach us when you...
 - want to help improve Timmy
 - want to make a website for Timmy
 - are using Timmy in your project(s)
+- want to fix, improve, or have suggestion for Timmy's Markdown files (like README.md or RELEASE.md) or Timmy's wiki
 
 We always want to hear from you!
 
