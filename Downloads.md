@@ -9,5 +9,7 @@ All downloads of Timmy are listed here, along with SHA1 checksum. Sorted from la
 |[Timmy 1.0.0](https://github.com/42tm/timmy/archive/v1.0.0.zip)|ZIP|a98bbbb6e05e4ea82f3318acf6100d8cc3b508ed|
 |[Timmy 1.0.0](https://github.com/42tm/timmy/archive/v1.0.0.tar.gz)|Tarball|3af84b4670549b62334677b364b54568d9fde29b|
 
+- - -
+
 Alternatively, you can also press this button to download Timmy from SourceForge (latest release):  
 [![Download timmy](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/timmy-unit/files/latest/download)
