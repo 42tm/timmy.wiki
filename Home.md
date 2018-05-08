@@ -9,7 +9,7 @@ Timmy is a Pascal unit (which is the same as library) for creating chat bots. It
 
 [Timmy website](http://42tm.github.io/timmy)  
 [Timmy project on SourceForge](http://sourceforge.net/projects/timmy-unit/)  
-[Timmy downloads]()  
+[Timmy downloads](Downloads/)  
 
 Since the README of Timmy covers pretty much everything about Timmy, the wiki has nothing much to offer.
 
