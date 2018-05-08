@@ -7,7 +7,7 @@ Reach us when you...
 - found a bug in Timmy
 - have a new idea/suggestion for Timmy
 - have a user review
-- want to make a port of Timmy (possible in another programming language)
+- want to make a port of Timmy (possibly in another programming language)
 - want to fix Timmy
 - want to help improve Timmy
 - want to make a website for Timmy
