@@ -1,8 +1,8 @@
 Welcome to the Timmy wiki!
 
-Brief introduction about Timmy
-------------------------------
-Timmy is a Pascal unit (which is the same as library) for creating chat bots. It provides an object type called 
+Brief introduction of Timmy
+---------------------------
+Timmy is a Pascal unit (unit = library) for creating chat bots. It provides an object type called 
 `TTimmy`, to which you can assign your variables to make bots. It also provides some other helper functions that can be handy when you are dealing with input/output from your `TTimmy` bot.
 
 Links for navigation
