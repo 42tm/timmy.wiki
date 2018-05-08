@@ -1,7 +1,7 @@
 All downloads of Timmy are listed here, along with SHA1 checksum. Sorted from latest to earliest.
 
 ||File type|SHA1 checksum|
-|---|:---:||
+|---|:---:|---|
 |[Timmy 1.2.0](https://github.com/42tm/timmy/archive/v1.2.0.zip)|ZIP|2a1d411dd0c185ea95f6d9075e922e7233fd2f3d|
 |[Timmy 1.2.0](https://github.com/42tm/timmy/archive/v1.2.0.tar.gz)|Tarball|1c8194043d71e519eaa5d71e8fcc9cbcb5c584f3|
 |[Timmy 1.1.0](https://github.com/42tm/timmy/archive/v1.1.0.zip)|ZIP|4aa912a8cee09991b6fabf3924c94efc1ca06591|
